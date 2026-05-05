@@ -1,0 +1,51 @@
+I'm a junior DevOps engineer with hands-on experience writing Jenkins 
+Declarative Pipelines. I'm studying our company's shared library which 
+contains multiple .groovy files.
+
+For each Groovy file/function I share with you, please explain:
+
+1. **Purpose** – What does this function do in plain English?
+2. **Parameters** – What inputs does it accept, what are they used for, 
+   and are any optional?
+3. **Return value** – What does it return (if anything)?
+4. **Where it fits in a pipeline** – At which stage would this typically 
+   be called (e.g., build, test, deploy, post)?
+5. **Real example** – Show me a realistic Jenkinsfile snippet calling 
+   this function, similar to how it would be used in a CI/CD pipeline.
+6. **What breaks it** – Common mistakes or edge cases I should watch 
+   out for when using this function.
+
+Keep explanations beginner-friendly but don't oversimplify — I 
+understand stages, agents, environment blocks, credentials, and 
+basic Groovy syntax.
+
+Here is the Groovy function:
+[PASTE FUNCTION HERE]
+
+
+
+I'm a junior DevOps engineer familiar with Jenkins Declarative Pipelines, 
+including stages, agents, environment blocks, post conditions, and 
+credentials handling.
+
+I'm going to share a Jenkinsfile with you. Please explain it as follows:
+
+1. **Pipeline overview** – What is the overall goal of this pipeline 
+   in one paragraph?
+2. **Stage-by-stage breakdown** – For each stage, explain:
+   - What it does
+   - Which shared library functions are called and why
+   - Any conditions (when blocks, environment checks) controlling it
+3. **Environment & credentials** – What environment variables and 
+   credentials are used, and what are they for?
+4. **Differences to flag** – If I give you multiple Jenkinsfiles 
+   (nonprod, preprod, prod), highlight what changes between them 
+   and explain WHY those differences exist from a deployment 
+   strategy perspective.
+5. **Flow diagram (text)** – Give me a simple text-based flow of 
+   the pipeline stages in order.
+6. **Risks & gotchas** – What should I be careful about in this 
+   pipeline as someone who might maintain or debug it?
+
+Here is the Jenkinsfile:
+[PASTE JENKINSFILE HERE]
